@@ -1,0 +1,9 @@
+{
+  "name": "Verbal Voyage", "short_name": "Verbal Voyage", "id": "./", "start_url": "./", "scope": "./", "display": "standalone",
+  "background_color": "#e6effa", "theme_color": "#e6effa",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

@@ -1,0 +1,1 @@
+var e=/(?<=[άέήίόύώ].*[αεηιουω].*)(?<!^στέλι)ος$/,t=t=>t.replace(e,`ε`).replace(/(?<=[οόαάηήιί])ς$/,``),n=e=>new Map(e.split(`,`).map(e=>e.trim().split(` `))),r=(e,t)=>t.reduce((e,[t,n])=>e.replace(t,n),e),i=(e,t)=>e.split(/([ -])/).map(e=>(e=>e&&e[0].toUpperCase()+e.slice(1))(t(e.toLowerCase()))).join(``);export{t as i,n,r,i as t};
